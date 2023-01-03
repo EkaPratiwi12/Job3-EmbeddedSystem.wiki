@@ -1,0 +1,5 @@
+![jobsheet 3-C-1](https://user-images.githubusercontent.com/118663389/210365877-064cbca8-13de-48e6-bf21-8d32d39e6cbb.gif)
+![jobsheet 3-D-1](https://user-images.githubusercontent.com/118663389/210366080-99328222-92f2-4edd-9543-0b3ddbf49cc3.gif)
+![jobsheet 3-E-2](https://user-images.githubusercontent.com/118663389/210366106-abbf2890-4c38-463a-abdd-727d7ed8ee79.gif)
+![jobsheet 3-A-2](https://user-images.githubusercontent.com/118663389/210366130-c52d871d-1c59-4165-ae98-69111f735b4c.gif)
+![jobsheet 3-B-1](https://user-images.githubusercontent.com/118663389/210366203-d66ace30-de4c-4fe3-b07c-d639c3ea408f.gif)
